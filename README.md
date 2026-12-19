@@ -3,6 +3,8 @@
 -create React App
 -Configured TailwindCSS
 -Header
+-Routing
+-Form Validation
 -login Form
 -Sign up form
 
