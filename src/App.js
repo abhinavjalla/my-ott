@@ -1,7 +1,7 @@
-import './App.css';
+import Body from './components/Body';
 
 function App() {
-  return <div className="App font-bold text-green-800">Hello World!!!!</div>;
+  return <Body />;
 }
 
 export default App;
