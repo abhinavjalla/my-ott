@@ -7,6 +7,9 @@
 -Form Validation
 -login Form
 -Sign up form
+-useRef Hook
+-Deploying our app to production
+-Created Redux store with userSlice
 
 # Features
 
